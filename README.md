@@ -1,4 +1,3 @@
-
 ![](banner.jpg)
 <hr1>tecnologia é o futuro!!<hr1>
 <hr2>entender,para atender um novo conceito em informática!!<hr2>
